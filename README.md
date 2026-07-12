@@ -18,12 +18,14 @@ Explore matched jobs, sorting by match score, date, or source. Direct apply link
 ### ◈ Smart Preferences (City Autocomplete, Tag Selection, & Currency)
 Customize search criteria. Multi-role selection, skill keywords (combining suggestions + custom tags), city-specific location autocomplete (e.g., *Pune, India*), and optional salary configurations with automatic currency selection (`₹ INR`, `$ USD`, etc.).
 
-![Preferences Demo](assets/preferences_demo.webp)
+![Preferences Configuration](assets/preferences.png)
 
 ### ✉ Guided Email Setup Wizard
 An interactive 3-step configuration flow supporting Gmail, Outlook, Yahoo Mail, and custom SMTP setups. Includes direct links to Google Account App Passwords and a real-time progress checklist.
 
-![Email Setup Wizard Demo](assets/email_wizard_demo.webp)
+| Step 1: Choose Provider | Step 2: Configure & Verify |
+| --- | --- |
+| ![Email Setup Step 1](assets/email_wizard_step1.png) | ![Email Setup Step 2](assets/email_wizard_step2.png) |
 
 ---
 
